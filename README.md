@@ -1,5 +1,31 @@
 # AInvoice
 
+Offline-first billing software for independent shops, retailers, wholesalers and dealers.
+
+<p align="center">
+<a href="https://github.com/artclass11/ainvoice/archive/refs/heads/main.zip"><img alt="Download Source ZIP" src="https://img.shields.io/badge/Download-Source%20ZIP-1F6FEB?style=for-the-badge"></a>
+<a href="https://github.com/artclass11/ainvoice/releases/download/app-v0.1.1/AInvoice_0.1.1_aarch64.dmg"><img alt="Download macOS ARM64" src="https://img.shields.io/badge/Download-macOS%20ARM64-374151?style=for-the-badge"></a>
+<a href="https://github.com/artclass11/ainvoice/releases/download/app-v0.1.1/AInvoice_0.1.1_x64.dmg"><img alt="Download macOS Intel" src="https://img.shields.io/badge/Download-macOS%20Intel-374151?style=for-the-badge"></a>
+<a href="https://github.com/artclass11/ainvoice/releases/download/app-v0.1.0/AInvoice_0.1.0_x64-setup.exe"><img alt="Download Windows x64" src="https://img.shields.io/badge/Download-Windows%20x64-1F6FEB?style=for-the-badge"></a>
+<a href="https://github.com/artclass11/ainvoice/releases/download/app-v0.1.0/AInvoice_0.1.0_amd64.AppImage"><img alt="Download Linux AppImage" src="https://img.shields.io/badge/Download-Linux%20AppImage-4B5563?style=for-the-badge"></a>
+<a href="https://github.com/artclass11/ainvoice/releases/download/app-v0.1.0/AInvoice_0.1.0_android_arm64_debug.apk"><img alt="Download Android Debug APK" src="https://img.shields.io/badge/Download-Android%20Debug%20APK-317A55?style=for-the-badge"></a>
+<a href="https://github.com/artclass11/ainvoice/releases"><img alt="View All Releases" src="https://img.shields.io/badge/View-All%20Releases-4B5563?style=for-the-badge"></a>
+<a href="https://www.instagram.com/amormagics/"><img alt="Contact Instagram" src="https://img.shields.io/badge/Contact-Instagram-C13584?style=for-the-badge"></a>
+</p>
+
+**Status:** Early Access. macOS downloads are v0.1.1; Windows, Linux and Android downloads listed below are v0.1.0. The Android package is a debug build.
+
+The source ZIP contains project files, not a prebuilt installer. Platform downloads are linked individually and labelled with their build version.
+
+**Interested in acquiring, licensing or partnering on this project?** [Contact @amormagics on Instagram](https://www.instagram.com/amormagics/).
+
+## Project documentation
+
+<details>
+<summary>Open full setup instructions, technical documentation and project details</summary>
+
+# AInvoice
+
 **Easy billing. Smarter business.**
 
 AInvoice is an open-source, offline-first billing application for independent shops, retailers, wholesalers and large dealers. The default workflow is designed for non-technical users; the underlying data model is being expanded for larger operations.
@@ -130,3 +156,6 @@ Read [SECURITY.md](./SECURITY.md) and [ENTERPRISE_READINESS.md](./docs/ENTERPRIS
 ## License
 
 Apache-2.0. Third-party dependencies and optional integrations retain their own licenses.
+
+
+</details>
